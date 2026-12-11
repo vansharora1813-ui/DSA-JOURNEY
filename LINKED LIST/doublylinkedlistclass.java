@@ -72,6 +72,18 @@ class DoublyLinkedList{
         temp = temp.prev;
         }
     }
+void insertAtIndex(int val , int idx){
+     Node temp = head;
+     for(int i = 1 ; i <  idx-1 ; i++){
+        temp = temp.next;
+     }
+     Node a = new Node(val);
+     a.next = temp.next;
+     temp.next = a;
+     a.prev = temp;
+     temp.next.prev = a ;
+     size ++;
+}
 }
 
 
@@ -83,9 +95,12 @@ public class doublylinkedlistclass{
         list.insertAtHead(30);
         list.insertAtHead(40);
         list.display();
-        list.deleteAtHead();
+        // list.deleteAtHead();
+        // list.display();
+        // list.deleteAtTail();
+        // list.display();
+        list.insertAtIndex(100,3);
         list.display();
-        list.deleteAtTail();
-        list.display();
+
     }
 }
