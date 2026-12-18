@@ -73,6 +73,11 @@ class DoublyLinkedList{
         }
     }
 void insertAtIndex(int val , int idx){
+    if (idx < 0 || idx > size) {
+        System.out.println("invalid") ;
+        return ;
+    }
+    else{
      Node temp = head;
      for(int i = 1 ; i <  idx-1 ; i++){
         temp = temp.next;
@@ -83,7 +88,9 @@ void insertAtIndex(int val , int idx){
      a.prev = temp;
      temp.next.prev = a ;
      size ++;
-}
+    }
+
+    }
 }
 
 
