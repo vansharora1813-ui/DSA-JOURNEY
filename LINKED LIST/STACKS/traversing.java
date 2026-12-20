@@ -96,21 +96,21 @@
 
 //push element at bottom recursively..
 
-package STACKS ;
-import java.util.* ;
-public class traversing{
-    public static void main(String[] args) {
-        Stack <Integer> st = new Stack<>();
-        st.push(10);
-        st.push(20);
-        st.push(30);
-        st.push(40);
-        st.push(50);
+// package STACKS ;
+// import java.util.* ;
+// public class traversing{
+//     public static void main(String[] args) {
+//         Stack <Integer> st = new Stack<>();
+//         st.push(10);
+//         st.push(20);
+//         st.push(30);
+//         st.push(40);
+//         st.push(50);
 
-        // System.out.println(st);
-        recursivelyreverse(st);
-        System.out.println(st);
-    }
+//         // System.out.println(st);
+//         recursivelyreverse(st);
+//         System.out.println(st);
+//     }
 
     // public static void pushAtBottom(Stack<Integer> st , int ele){
     //     int element = ele;
@@ -126,12 +126,12 @@ public class traversing{
 
 
     //reversing the stack recursively !!
-    public static void recursivelyreverse(Stack <Integer> st ){
-         if(st.isEmpty()) return;
-        recursivelyreverse(st);
-        int TOP = st.pop();
-        recursivelyreverse(st);
-        st.push(TOP);
-    }
+//     public static void recursivelyreverse(Stack <Integer> st ){
+//          if(st.isEmpty()) return;
+//          int TOP = st.pop();
+//         recursivelyreverse(st);
+//         recursivelyreverse(st);
+//         st.push(TOP);
+//     }
 
-}
+// }
